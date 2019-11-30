@@ -1,6 +1,9 @@
 # Description
 Lite npc table, keyvaluepair
 
+# Filename
+> npc_pch.txt
+
 # Example
 > [gremlin]	=	1020001  
 > [rabbit]	=	1020002  
