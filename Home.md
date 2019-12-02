@@ -1,5 +1,5 @@
-Welcome to the L2ScriptMaker wiki!
+# Welcome to the L2ScriptMaker wiki!
 
-# Links
+## Links
 * [Instruction for application use.](https://github.com/dmitryvhf/L2ScriptMaker/wiki/App-Modules)  
 * [Description for server script files.](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts)
