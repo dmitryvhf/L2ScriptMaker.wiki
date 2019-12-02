@@ -11,5 +11,8 @@ Cached service, lite npc table, keyvaluepair
 
 # Format
 * **Id** - integer, npcdata id  
+* Splitter - [tab]
 * **Name** - string, non-protected text  
-Splitter - [tab]
+
+
+Addition. Id column have static text size - 5 symbols. For numbers less than 5 characters, use a space character to the right.
