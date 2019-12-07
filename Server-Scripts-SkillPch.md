@@ -13,5 +13,5 @@ Lite skill table, keyvaluepair
 * **Name** - string, protected text
 * **Id** - integer, global Unique ID
   * formula skilldata: skill_id * chronicValue + level
-  * chronicValue. 256 - default value, 65536 - for CT+ cronicles
+  * chronic multiplier. 256 - default value, 65536 - for CT+ cronicles
   * example, for "s_power_strike11" (skillid=3, level=1), chronicValue = 3 * 256 + 1 = 769
