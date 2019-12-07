@@ -5,5 +5,9 @@ Any information about server script files. Format, sctucture, using, specificati
 * [Npcdata cached file](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-CachedScript-NpcCache)
 
 ## Scripts
-* [Itemdata Pch file](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-ItemPch)
-* [Npcdata Pch file](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-NpcPch)
+* [Itemdata Pch](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-ItemPch)  
+* [Npcdata Pch](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-NpcPch)  
+* [SkillData](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-NpcPch)  
+
+## Other
+What is it "Pch"? Possible "Portable Collection Hash"
