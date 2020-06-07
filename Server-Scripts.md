@@ -5,6 +5,7 @@ Any information about server script files. Format, sctucture, using, specificati
 * [Npcdata cached file](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-CachedScript-NpcCache)
 
 ## Scripts
+* [Ai.obj](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-AiObj)  
 * [Itemdata Pch](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-ItemPch)  
 * [Npcdata Pch](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-NpcPch)  
 * [SkillData](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-SkillData)  
