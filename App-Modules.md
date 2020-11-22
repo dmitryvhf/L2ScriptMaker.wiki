@@ -4,4 +4,4 @@
 Description for application modules
 
 ### Modules
-* NpcPch Maker
+* [NpcPch Maker](https://github.com/dmitryvhf/L2ScriptMaker/wiki/App.-NpcPch-Maker)
