@@ -13,3 +13,17 @@ This feature use for translating all say/shout npc messages.
   * Select target Ai.obj
   * waiting
   * check ai_messages.txt file into current folder
+
+# Example code
+Before import
+> fetch_i  
+> push_const 0  
+> S36732. "山寨争夺战"  
+> push_string S36732
+
+Import translated text
+> fetch_i  
+> push_const 0  
+> S36732. "Competition for the Bandit Stronghold"  
+> push_string S36732
+
