@@ -4,4 +4,7 @@
 Description for application modules
 
 ### Modules
+
+* [AI.obj MessageImporter](https://github.com/dmitryvhf/L2ScriptMaker/wiki/AI.obj-Sxxx.-messages-importer)
+
 * [NpcPch Maker](https://github.com/dmitryvhf/L2ScriptMaker/wiki/App.-NpcPch-Maker)
