@@ -10,3 +10,4 @@ Description for application modules
 * [NpcPch Maker](https://github.com/dmitryvhf/L2ScriptMaker/wiki/App.-NpcPch-Maker)
 
 * [GeoData Index Generator](https://github.com/dmitryvhf/L2ScriptMaker/wiki/App.GeoData-Index-Generator)
+* [GeoData Map number Calculator](https://github.com/dmitryvhf/L2ScriptMaker/wiki/App.GeoData-Map-number-calculator)
