@@ -1,0 +1,1 @@
+Module for generator [geo_index.txt](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-GeoData#geo_indextxt)
