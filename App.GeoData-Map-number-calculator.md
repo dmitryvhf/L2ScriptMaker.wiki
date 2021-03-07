@@ -1,4 +1,4 @@
-Use for calculate geodata file number for world position.
+Use for calculate geodata map number for world position.
 
 ## Use
 * open module
