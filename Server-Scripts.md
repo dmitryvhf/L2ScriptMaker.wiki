@@ -4,6 +4,13 @@ Any information about server script files. Format, sctucture, using, specificati
 ## CachedScript
 * [Npcdata cached file](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-CachedScript-NpcCache)
 
+## [Geodata](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-GeoData-GeoIndex)  
+* pathnode.bin
+* SuperPoint.bin
+* XX_YY_conv.dat
+* XX_YY_conv.txt
+* geo_index.txt
+
 ## Scripts
 * [Ai.obj](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-AiObj)  
 * [Itemdata Pch](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-ItemPch)  
