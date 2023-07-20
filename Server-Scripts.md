@@ -17,6 +17,7 @@ Any information about server script files. Format, sctucture, using, specificati
 * [Npcdata Pch](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-NpcPch)  
 * [SkillData](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-SkillData)  
 * [SkillData Pch](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-SkillPch)  
+* [SkillData Pch2](https://github.com/dmitryvhf/L2ScriptMaker/wiki/Server-Scripts-SkillPch2)  
 
 ## Other
 What is it "Pch"? Possible "Portable Collection Hash"
