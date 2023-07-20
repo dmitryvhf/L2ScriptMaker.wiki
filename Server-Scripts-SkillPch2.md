@@ -60,9 +60,15 @@ ab_XXX values from manual_pch.
 hit_time = skill_hit_time + skill_cool_time
 
 ## reuse
-Formula: reuse_delay - skill_hit_time - skill_cool_time  
+### variance 1
+Formula: [Reuse_Delay - (Skill_Hit_Time - Skill_Hit_Cancel_Time)  
 Example: skill_hit_time=1.08 skill_cool_time = 0.72 skill_hit_cancel_time=0.5 reuse_delay=13  
 reuse = 11
+### variance 2
+reuse_delay - (skill_hit_time + skill_cool_time)  
+### variance 3 (L2ScriptMaker)
+reuse_delay - (skill_hit_time - skill_cool_time)  
+
 
 ## is_magic
 if is_magic 1 else 0
