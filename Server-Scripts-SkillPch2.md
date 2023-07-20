@@ -20,7 +20,7 @@ Basic skill properties, table
 * 29=attribute
 * -1=abnormal_type
 * 0=abnormal_lv
-* 2=skill_hit_time
+* 2=hit_time
 * 11=reuse
 * 0=is_magic
 * -12345=fixed value, end of skill record
@@ -56,13 +56,13 @@ ab_XXX values from manual_pch.
 > 30=poison  
 > 74=song_of_earth  
 
-## skill_hit_time
-this is skill_hit_time. Note, it's meant for a group for 4-5 people 1.5=2
+## hit_time
+hit_time = skill_hit_time + skill_cool_time
 
-## reuse_delay
-Formula: [reuse_delay - (skill_hit_time - skill_hit_cancel_time)]  
-Example: skill_hit_time=1.08 skill_hit_cancel_time=0.5 reuse_delay=13  
-reuse = 12
+## reuse
+Formula: reuse_delay - skill_hit_time - skill_cool_time  
+Example: skill_hit_time=1.08 skill_cool_time = 0.72 skill_hit_cancel_time=0.5 reuse_delay=13  
+reuse = 11
 
 ## is_magic
 if is_magic 1 else 0
